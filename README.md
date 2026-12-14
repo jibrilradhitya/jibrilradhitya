@@ -3,7 +3,7 @@
   <h3>Jibril Radhitya Anwar | Informatics Student · UI/UX, Design &amp; Databases</h3>
 
   <p>
-    <a href="mailto:jibrilradhitya@gmail.com">
+    <a href="mailto:jibrilradhitya27@gmail.com">
       <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://linkedin.com/in/jibrilradhitya" target="_blank">
@@ -32,7 +32,7 @@
     </tr>
     <tr>
       <td colspan="3" align="center">
-        <img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="UI/UX &amp; Design" />
+        <img src="https://skillicons.dev/icons?i=figma,canva,ps,ai,sketch" alt="UI/UX &amp; Design" />
       </td>
     </tr>
     <tr>
@@ -48,7 +48,7 @@
         <img src="https://skillicons.dev/icons?i=html,css,js" alt="Front end" />
       </td>
       <td align="center">
-        <img src="https://skillicons.dev/icons?i=py,c,cpp,git,linux" alt="Back end &amp; Tools" />
+        <img src="https://skillicons.dev/icons?i=py,c,cpp,azure,git,linux" alt="Back end &amp; Tools" />
       </td>
     </tr>
   </table>
@@ -56,5 +56,5 @@
 
 <br/>
 
-* 📫 **Contact:** jibrilraditya27@gmail.com
+* 📫 **Contact:** jibrilradhitya27@gmail.com
 * 📍 **Location:** Sidoarjo, East Java, Indonesia
