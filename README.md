@@ -9,7 +9,7 @@
     <a href="https://linkedin.com/in/jibrilradhitya" target="_blank">
       <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://instagram.com/jibrilradhitya" target="_blank">
+    <a href="https://www.instagram.com/ubeddd._?hvrq=MThva2NnMDR1NWk0dA%3D%3D&utm_source=qr" target="_blank">
       <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
   </p>
@@ -56,5 +56,5 @@
 
 <br/>
 
-* 📫 **Contact:** jibrilradhitya@gmail.com
-* 📍 **Location:** Surabaya, East Java, Indonesia
+* 📫 **Contact:** jibrilraditya27@gmail.com
+* 📍 **Location:** Sidoarjo, East Java, Indonesia
