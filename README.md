@@ -6,7 +6,7 @@
     <a href="mailto:jibrilradhitya27@gmail.com">
       <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://linkedin.com/in/jibrilradhitya" target="_blank">
+    <a href="https://www.linkedin.com/in/jibril-radhitya-02a28b456/" target="_blank">
       <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://www.instagram.com/ubeddd._?hvrq=MThva2NnMDR1NWk0dA%3D%3D&utm_source=qr" target="_blank">
