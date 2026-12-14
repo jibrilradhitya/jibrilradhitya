@@ -24,31 +24,50 @@
 <br/>
 
 <div align="center">
-  <h3>🛠️ Tools &amp; Technologies</h3>
+  <h3>
+    <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" width="28" align="absmiddle" alt="Octocat" />
+    <i>Tools &amp; Technologies</i>
+  </h3>
 
   <table>
     <tr>
-      <th colspan="3" align="center">UI/UX &amp; Design</th>
+      <th align="center">UI/UX &amp; Design</th>
     </tr>
     <tr>
-      <td colspan="3" align="center">
-        <img src="https://skillicons.dev/icons?i=figma,canva,ps,ai,sketch" alt="UI/UX &amp; Design" />
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="38" height="38" alt="Figma" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="38" height="38" alt="Canva" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xd/xd-original.svg" width="38" height="38" alt="Adobe XD" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" width="38" height="38" alt="Photoshop" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg" width="38" height="38" alt="Illustrator" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sketch/sketch-original.svg" width="38" height="38" alt="Sketch" />
       </td>
     </tr>
+  </table>
+
+  <table>
     <tr>
       <th align="center">Databases</th>
-      <th align="center">Front end</th>
-      <th align="center">Back end &amp; Tools</th>
+      <th align="center">Front-end</th>
+      <th align="center">Back-end &amp; Tools</th>
     </tr>
     <tr>
       <td align="center">
-        <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" alt="MySQL" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40" alt="PostgreSQL" />
       </td>
       <td align="center">
-        <img src="https://skillicons.dev/icons?i=html,css,js" alt="Front end" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="38" height="38" alt="HTML5" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="38" height="38" alt="CSS3" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" />
       </td>
       <td align="center">
-        <img src="https://skillicons.dev/icons?i=py,c,cpp,azure,git,linux" alt="Back end &amp; Tools" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="38" height="38" alt="C" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="38" height="38" alt="Java" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" />&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="38" height="38" alt="Linux" />
       </td>
     </tr>
   </table>
