@@ -19,7 +19,7 @@
 
 ### 👤 About Me
 
-*I am an Informatics student at **UPN Veteran Jawa Timur** passionate about UI/UX, visual design, and database design. I enjoy crafting intuitive user interfaces and clean design systems while keeping data structures and schemas organized and reliable.*
+*I am an Informatics undergraduate at **UPN Veteran Jawa Timur** with a strong interest in UI/UX design, web development, and database architecture. I love turning ideas into functional, user-friendly digital solutions and continuously sharpening my technical skills through hands-on projects.*
 
 <br/>
 
