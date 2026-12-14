@@ -1,16 +1,60 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hello, Welcome to My Profile 🌟</h1>
+  <h3>Jibril Radhitya Anwar | Informatics Student · UI/UX, Design &amp; Databases</h3>
 
-<!--
-**jibrilradhitya/jibrilradhitya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p>
+    <a href="mailto:jibrilradhitya@gmail.com">
+      <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://linkedin.com/in/jibrilradhitya" target="_blank">
+      <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://instagram.com/jibrilradhitya" target="_blank">
+      <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+  </p>
+</div>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👤 About Me
+
+*I am an Informatics student at **UPN Veteran Jawa Timur** passionate about UI/UX, visual design, and database design. I enjoy crafting intuitive user interfaces and clean design systems while keeping data structures and schemas organized and reliable.*
+
+<br/>
+
+<div align="center">
+  <h3>🛠️ Tools &amp; Technologies</h3>
+
+  <table>
+    <tr>
+      <th colspan="3" align="center">UI/UX &amp; Design</th>
+    </tr>
+    <tr>
+      <td colspan="3" align="center">
+        <img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="UI/UX &amp; Design" />
+      </td>
+    </tr>
+    <tr>
+      <th align="center">Databases</th>
+      <th align="center">Front end</th>
+      <th align="center">Back end &amp; Tools</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
+      </td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=html,css,js" alt="Front end" />
+      </td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=py,c,cpp,git,linux" alt="Back end &amp; Tools" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br/>
+
+* 📫 **Contact:** jibrilradhitya@gmail.com
+* 📍 **Location:** Surabaya, East Java, Indonesia
